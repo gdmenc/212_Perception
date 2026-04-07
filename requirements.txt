@@ -1,0 +1,7 @@
+numpy
+pandas
+opencv-python
+# pyrealsense2
+# pyrealsense2-macosx
+open3d
+ultralytics
