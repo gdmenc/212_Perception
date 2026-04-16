@@ -43,6 +43,7 @@ const cv::Scalar COLOR_PURPLE = {128,   0, 128};
 const cv::Scalar COLOR_BLUE   = {255,   0,   0};
 const cv::Scalar COLOR_WHITE  = {255, 255, 255};
 const cv::Scalar COLOR_GREEN  = {  0, 255,   0};
+const cv::Scalar COLOR_RED    = {  0,   0, 255};
 
 // Minimum contour area to filter noise (pixels²)
 const double MIN_AREA = 500.0;
