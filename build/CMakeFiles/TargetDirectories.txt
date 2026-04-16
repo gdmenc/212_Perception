@@ -1,0 +1,4 @@
+/Users/gdmen/MIT/sp26/2.12/212_Perception/build/CMakeFiles/my_realsense_app.dir
+/Users/gdmen/MIT/sp26/2.12/212_Perception/build/CMakeFiles/color_detection.dir
+/Users/gdmen/MIT/sp26/2.12/212_Perception/build/CMakeFiles/edit_cache.dir
+/Users/gdmen/MIT/sp26/2.12/212_Perception/build/CMakeFiles/rebuild_cache.dir
